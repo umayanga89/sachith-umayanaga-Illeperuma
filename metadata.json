@@ -1,0 +1,6 @@
+{
+  "name": "AirBand FM",
+  "description": "Free open-frequency FM voice transceiver where any number of people can tune in and talk together live.",
+  "requestFramePermissions": ["microphone", "camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,66 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Outfit", system-ui, sans-serif;
+  --font-sans: "Plus Jakarta Sans", system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, monospace;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    background-color: #f3f3ef;
+    color: #141619;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  h1, h2, h3, .font-display {
+    font-family: var(--font-display);
+  }
+}
+
+/* Custom precision FM dial slider */
+input[type="range"].fm-slider {
+  -webkit-appearance: none;
+  appearance: none;
+  background: transparent;
+  cursor: pointer;
+}
+
+input[type="range"].fm-slider::-webkit-slider-runnable-track {
+  height: 6px;
+  border-radius: 9999px;
+  background: #272b33;
+}
+
+input[type="range"].fm-slider::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 22px;
+  height: 36px;
+  border-radius: 4px;
+  background: #e5481b;
+  border: 2px solid #ffffff;
+  margin-top: -15px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.35);
+  transition: transform 150ms cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+input[type="range"].fm-slider::-webkit-slider-thumb:hover {
+  transform: scale(1.06);
+}
+
+input[type="range"].fm-slider::-moz-range-track {
+  height: 6px;
+  border-radius: 9999px;
+  background: #272b33;
+}
+
+input[type="range"].fm-slider::-moz-range-thumb {
+  width: 22px;
+  height: 36px;
+  border-radius: 4px;
+  background: #e5481b;
+  border: 2px solid #ffffff;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.35);
+}
